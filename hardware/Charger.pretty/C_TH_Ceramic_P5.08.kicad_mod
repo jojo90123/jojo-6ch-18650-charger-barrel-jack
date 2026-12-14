@@ -1,0 +1,17 @@
+(footprint "C_TH_Ceramic_P5.08"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "Radial ceramic capacitor, 5.08mm lead pitch, ~5.6x4.2mm body")
+  (tags "capacitor ceramic TH")
+  (attr through_hole)
+  (property "Reference" "C" (at 0 3.6 0) (layer "F.SilkS") (effects (font (size 0.7 0.7) (thickness 0.12))))
+  (property "Value" "10uF" (at 0 -3.6 0) (layer "F.Fab") (effects (font (size 0.6 0.6) (thickness 0.1))))
+  (fp_rect (start -3.3 -2.5) (end 3.3 2.5) (stroke (width 0.12) (type solid)) (fill no) (layer "F.Fab"))
+  (fp_rect (start -3.5 -2.7) (end 3.5 2.7) (stroke (width 0.12) (type solid)) (fill no) (layer "F.SilkS"))
+  (fp_rect (start -3.9 -3.1) (end 3.9 3.1) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+  (pad "1" thru_hole circle (at -2.54 0) (size 1.8 1.8) (drill 0.80) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at  2.54 0) (size 1.8 1.8) (drill 0.80) (layers "*.Cu" "*.Mask"))
+  (model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D6.0mm_W2.5mm_P5.00mm.step"
+    (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
+)

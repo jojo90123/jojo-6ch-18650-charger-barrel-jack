@@ -1,0 +1,739 @@
+#VRML V2.0 utf8
+#kicad StepUp wrl exported (mm)
+#placeholder model for Jojo charger
+
+Shape {
+  appearance Appearance { material DEF PCB Material {
+  ambientIntensity 0.200
+  diffuseColor 0.070 0.090 0.160
+  specularColor 0.120 0.120 0.180
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.250
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.543307 4.429134 0.000000,
+    3.543307 4.429134 0.000000,
+    3.543307 -4.429134 0.000000,
+    -3.543307 -4.429134 0.000000,
+    -3.543307 4.429134 0.393701,
+    3.543307 4.429134 0.393701,
+    3.543307 -4.429134 0.393701,
+    -3.543307 -4.429134 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF USBC Material {
+  ambientIntensity 0.200
+  diffuseColor 0.550 0.550 0.560
+  specularColor 0.500 0.500 0.500
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.653543 -4.330709 0.078740,
+    1.653543 -4.330709 0.078740,
+    1.653543 -5.255906 0.078740,
+    -1.653543 -5.255906 0.078740,
+    -1.653543 -4.330709 1.377953,
+    1.653543 -4.330709 1.377953,
+    1.653543 -5.255906 1.377953,
+    -1.653543 -5.255906 1.377953
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF HOLE Material {
+  ambientIntensity 0.200
+  diffuseColor 0.050 0.050 0.050
+  specularColor 0.300 0.300 0.300
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.200
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -1.259843 -4.960630 0.275591,
+    1.259843 -4.960630 0.275591,
+    1.259843 -5.275591 0.275591,
+    -1.259843 -5.275591 0.275591,
+    -1.259843 -4.960630 1.181102,
+    1.259843 -4.960630 1.181102,
+    1.259843 -5.275591 1.181102,
+    -1.259843 -5.275591 1.181102
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 3.716535 0.000000,
+    -3.366142 3.716535 0.000000,
+    -3.366142 3.283465 0.000000,
+    -3.562992 3.283465 0.000000,
+    -3.562992 3.716535 0.393701,
+    -3.366142 3.716535 0.393701,
+    -3.366142 3.283465 0.393701,
+    -3.562992 3.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 2.716535 0.000000,
+    -3.366142 2.716535 0.000000,
+    -3.366142 2.283465 0.000000,
+    -3.562992 2.283465 0.000000,
+    -3.562992 2.716535 0.393701,
+    -3.366142 2.716535 0.393701,
+    -3.366142 2.283465 0.393701,
+    -3.562992 2.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 1.716535 0.000000,
+    -3.366142 1.716535 0.000000,
+    -3.366142 1.283465 0.000000,
+    -3.562992 1.283465 0.000000,
+    -3.562992 1.716535 0.393701,
+    -3.366142 1.716535 0.393701,
+    -3.366142 1.283465 0.393701,
+    -3.562992 1.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 0.716535 0.000000,
+    -3.366142 0.716535 0.000000,
+    -3.366142 0.283465 0.000000,
+    -3.562992 0.283465 0.000000,
+    -3.562992 0.716535 0.393701,
+    -3.366142 0.716535 0.393701,
+    -3.366142 0.283465 0.393701,
+    -3.562992 0.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 -0.283465 0.000000,
+    -3.366142 -0.283465 0.000000,
+    -3.366142 -0.716535 0.000000,
+    -3.562992 -0.716535 0.000000,
+    -3.562992 -0.283465 0.393701,
+    -3.366142 -0.283465 0.393701,
+    -3.366142 -0.716535 0.393701,
+    -3.562992 -0.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 -1.283465 0.000000,
+    -3.366142 -1.283465 0.000000,
+    -3.366142 -1.716535 0.000000,
+    -3.562992 -1.716535 0.000000,
+    -3.562992 -1.283465 0.393701,
+    -3.366142 -1.283465 0.393701,
+    -3.366142 -1.716535 0.393701,
+    -3.562992 -1.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 -2.283465 0.000000,
+    -3.366142 -2.283465 0.000000,
+    -3.366142 -2.716535 0.000000,
+    -3.562992 -2.716535 0.000000,
+    -3.562992 -2.283465 0.393701,
+    -3.366142 -2.283465 0.393701,
+    -3.366142 -2.716535 0.393701,
+    -3.562992 -2.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -3.562992 -3.283465 0.000000,
+    -3.366142 -3.283465 0.000000,
+    -3.366142 -3.716535 0.000000,
+    -3.562992 -3.716535 0.000000,
+    -3.562992 -3.283465 0.393701,
+    -3.366142 -3.283465 0.393701,
+    -3.366142 -3.716535 0.393701,
+    -3.562992 -3.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 3.716535 0.000000,
+    3.562992 3.716535 0.000000,
+    3.562992 3.283465 0.000000,
+    3.366142 3.283465 0.000000,
+    3.366142 3.716535 0.393701,
+    3.562992 3.716535 0.393701,
+    3.562992 3.283465 0.393701,
+    3.366142 3.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 2.716535 0.000000,
+    3.562992 2.716535 0.000000,
+    3.562992 2.283465 0.000000,
+    3.366142 2.283465 0.000000,
+    3.366142 2.716535 0.393701,
+    3.562992 2.716535 0.393701,
+    3.562992 2.283465 0.393701,
+    3.366142 2.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 1.716535 0.000000,
+    3.562992 1.716535 0.000000,
+    3.562992 1.283465 0.000000,
+    3.366142 1.283465 0.000000,
+    3.366142 1.716535 0.393701,
+    3.562992 1.716535 0.393701,
+    3.562992 1.283465 0.393701,
+    3.366142 1.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 0.716535 0.000000,
+    3.562992 0.716535 0.000000,
+    3.562992 0.283465 0.000000,
+    3.366142 0.283465 0.000000,
+    3.366142 0.716535 0.393701,
+    3.562992 0.716535 0.393701,
+    3.562992 0.283465 0.393701,
+    3.366142 0.283465 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 -0.283465 0.000000,
+    3.562992 -0.283465 0.000000,
+    3.562992 -0.716535 0.000000,
+    3.366142 -0.716535 0.000000,
+    3.366142 -0.283465 0.393701,
+    3.562992 -0.283465 0.393701,
+    3.562992 -0.716535 0.393701,
+    3.366142 -0.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 -1.283465 0.000000,
+    3.562992 -1.283465 0.000000,
+    3.562992 -1.716535 0.000000,
+    3.366142 -1.716535 0.000000,
+    3.366142 -1.283465 0.393701,
+    3.562992 -1.283465 0.393701,
+    3.562992 -1.716535 0.393701,
+    3.366142 -1.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 -2.283465 0.000000,
+    3.562992 -2.283465 0.000000,
+    3.562992 -2.716535 0.000000,
+    3.366142 -2.716535 0.000000,
+    3.366142 -2.283465 0.393701,
+    3.562992 -2.283465 0.393701,
+    3.562992 -2.716535 0.393701,
+    3.366142 -2.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF GOLD Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.620 0.220
+  specularColor 0.500 0.400 0.150
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.600
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    3.366142 -3.283465 0.000000,
+    3.562992 -3.283465 0.000000,
+    3.562992 -3.716535 0.000000,
+    3.366142 -3.716535 0.000000,
+    3.366142 -3.283465 0.393701,
+    3.562992 -3.283465 0.393701,
+    3.562992 -3.716535 0.393701,
+    3.366142 -3.716535 0.393701
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF CHIP Material {
+  ambientIntensity 0.200
+  diffuseColor 0.120 0.120 0.120
+  specularColor 0.250 0.250 0.250
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -0.984252 1.181102 0.393701,
+    0.984252 1.181102 0.393701,
+    0.984252 -0.787402 0.393701,
+    -0.984252 -0.787402 0.393701,
+    -0.984252 1.181102 0.728346,
+    0.984252 1.181102 0.728346,
+    0.984252 -0.787402 0.728346,
+    -0.984252 -0.787402 0.728346
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF CHIP Material {
+  ambientIntensity 0.200
+  diffuseColor 0.120 0.120 0.120
+  specularColor 0.250 0.250 0.250
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.300
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -2.559055 0.787402 0.393701,
+    -1.496063 0.787402 0.393701,
+    -1.496063 -0.393701 0.393701,
+    -2.559055 -0.393701 0.393701,
+    -2.559055 0.787402 0.629921,
+    -1.496063 0.787402 0.629921,
+    -1.496063 -0.393701 0.629921,
+    -2.559055 -0.393701 0.629921
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF METAL Material {
+  ambientIntensity 0.200
+  diffuseColor 0.780 0.780 0.800
+  specularColor 0.550 0.550 0.550
+  emissiveColor 0.000 0.000 0.000
+  shininess 0.700
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    1.377953 0.590551 0.393701,
+    2.362205 0.590551 0.393701,
+    2.362205 -0.393701 0.393701,
+    1.377953 -0.393701 0.393701,
+    1.377953 0.590551 0.590551,
+    2.362205 0.590551 0.590551,
+    2.362205 -0.393701 0.590551,
+    1.377953 -0.393701 0.590551
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
+
+Shape {
+  appearance Appearance { material DEF LED Material {
+  ambientIntensity 0.200
+  diffuseColor 0.200 0.850 0.300
+  specularColor 0.300 0.500 0.300
+  emissiveColor 0.050 0.250 0.050
+  shininess 0.800
+  transparency 0.000
+} }
+  geometry IndexedFaceSet {
+    solid FALSE
+    coord Coordinate { point [
+    -2.952756 -2.755906 0.393701,
+    -2.440945 -2.755906 0.393701,
+    -2.440945 -3.267717 0.393701,
+    -2.952756 -3.267717 0.393701,
+    -2.952756 -2.755906 0.570866,
+    -2.440945 -2.755906 0.570866,
+    -2.440945 -3.267717 0.570866,
+    -2.952756 -3.267717 0.570866
+    ] }
+    coordIndex [
+    1, 2, 3, 0, -1,
+    7, 6, 5, 4, -1,
+    4, 5, 1, 0, -1,
+    5, 6, 2, 1, -1,
+    6, 7, 3, 2, -1,
+    7, 4, 0, 3, -1
+    ]
+  }
+}
