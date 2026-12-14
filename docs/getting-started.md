@@ -1,5 +1,10 @@
 # Getting started
 
+> [!CAUTION]
+> **5 V ONLY. Do not plug in a 9 V, 12 V, 19 V laptop or any higher-voltage adapter.**
+> **This board has no over-voltage cut-off and no reverse-polarity protection.** A higher voltage will damage the ESP32 and the charger chips, and may damage the batteries. **Lithium cells can catch fire.**
+> **Use a 5 V, 2–3 A, 5.5 × 2.1 mm centre-positive adapter, and check the label before plugging in.** Many barrel-jack adapters look identical but are 9 V or 12 V. If you are not sure, measure the adapter with a multimeter first.
+
 This page explains what the Jojo 6-Channel 18650 Charger (barrel-jack version) is, what you need to build one, and how the pieces fit together. If you have never ordered a circuit board before, don't worry: every step is explained in the other guides.
 
 ![Board render](images/ESP32_6ch_charger_isometric.png)

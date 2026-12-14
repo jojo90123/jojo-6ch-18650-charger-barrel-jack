@@ -1,5 +1,10 @@
 # Using the charger
 
+> [!CAUTION]
+> **5 V ONLY. Do not plug in a 9 V, 12 V, 19 V laptop or any higher-voltage adapter.**
+> **This board has no over-voltage cut-off and no reverse-polarity protection.** A higher voltage will damage the ESP32 and the charger chips, and may damage the batteries. **Lithium cells can catch fire.**
+> **Use a 5 V, 2–3 A, 5.5 × 2.1 mm centre-positive adapter, and check the label before plugging in.** Many barrel-jack adapters look identical but are 9 V or 12 V. If you are not sure, measure the adapter with a multimeter first.
+
 Once the board is built and flashed ([assembly-guide.md](assembly-guide.md), [firmware.md](firmware.md)), this page covers day-to-day use.
 
 ## Powering it

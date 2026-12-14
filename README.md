@@ -1,5 +1,10 @@
 <h1 align="center">Jojo 6-Channel 18650 Charger: Barrel Jack Version</h1>
 
+> [!CAUTION]
+> **5 V ONLY. Do not plug in a 9 V, 12 V, 19 V laptop or any higher-voltage adapter.**
+> **This board has no over-voltage cut-off and no reverse-polarity protection.** A higher voltage will damage the ESP32 and the charger chips, and may damage the batteries. **Lithium cells can catch fire.**
+> **Use a 5 V, 2–3 A, 5.5 × 2.1 mm centre-positive adapter, and check the label before plugging in.** Many barrel-jack adapters look identical but are 9 V or 12 V. If you are not sure, measure the adapter with a multimeter first.
+
 <p align="center">
 An open-source board that charges <b>six 18650 lithium-ion cells at once</b>, with an ESP32-C3, an OLED and its own Wi-Fi dashboard. This edition is powered through a <b>DC barrel jack (5 V)</b>.
 </p>
